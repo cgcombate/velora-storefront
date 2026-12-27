@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" role="img" aria-labelledby="t d">
+  <title id="t">Utility Camp Cap — Sand, back</title>
+  <desc id="d">Utility Camp Cap — Sand, back — studio product illustration on a light grey backdrop.</desc>
+  
+  <defs>
+    <linearGradient id="studioBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f8f8f7"/>
+      <stop offset=".55" stop-color="#f5f5f5"/>
+      <stop offset="1" stop-color="#eeeeec"/>
+    </linearGradient>
+    <radialGradient id="studioLight" cx="38%" cy="18%" r="75%">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="floorShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#0b0b0b" stop-opacity=".2"/>
+      <stop offset=".55" stop-color="#0b0b0b" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#0b0b0b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fabric" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d8cbb5"/>
+      <stop offset=".42" stop-color="#c3b399"/>
+      <stop offset="1" stop-color="#9d8c72"/>
+    </linearGradient>
+    <linearGradient id="fabricSoft" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d8cbb5"/>
+      <stop offset=".5" stop-color="#c3b399"/>
+      <stop offset="1" stop-color="#9d8c72"/>
+    </linearGradient>
+    <linearGradient id="fabricRib" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#9d8c72"/>
+      <stop offset=".22" stop-color="#d8cbb5"/>
+      <stop offset=".55" stop-color="#b7a68b"/>
+      <stop offset=".85" stop-color="#d8cbb5"/>
+      <stop offset="1" stop-color="#9d8c72"/>
+    </linearGradient>
+    <linearGradient id="fabricDeep" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9d8c72"/>
+      <stop offset="1" stop-color="#c3b399"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f3f3f1"/>
+      <stop offset=".35" stop-color="#9c9c99"/>
+      <stop offset=".62" stop-color="#e3e3e0"/>
+      <stop offset="1" stop-color="#6d6d6a"/>
+    </linearGradient>
+    <linearGradient id="metalDark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b9bcc0"/>
+      <stop offset=".5" stop-color="#53565a"/>
+      <stop offset="1" stop-color="#a9adb1"/>
+    </linearGradient>
+    
+  <pattern id="weave" width="5" height="5" patternUnits="userSpaceOnUse">
+    <path d="M 0 5 L 5 0" stroke="#ffffff" stroke-opacity=".05" stroke-width="1"/>
+    <path d="M 0 0 L 5 5" stroke="#000000" stroke-opacity=".055" stroke-width="1"/>
+  </pattern>
+    
+    <clipPath id="crownClip"><path d="M 218 486 C 222 400 280 330 400 316 C 520 330 578 400 582 486 C 510 508 290 508 218 486 Z"/></clipPath>
+    <linearGradient id="cutout" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d9d9d7"/><stop offset=".4" stop-color="#f0f0ee"/><stop offset="1" stop-color="#f6f6f5"/>
+    </linearGradient>
+  </defs>
+  
+  <rect width="800" height="1000" fill="#f5f5f5"/>
+  <rect width="800" height="1000" fill="url(#studioBg)"/>
+  <rect width="800" height="1000" fill="url(#studioLight)"/>
+  <ellipse cx="400" cy="708" rx="232" ry="27" fill="url(#floorShadow)"/>
+  <g transform="translate(400 492) scale(1.2) translate(-400 -460)">
+    <path d="M 216 486 C 292 522 508 522 584 486 C 620 506 612 538 578 554 C 506 590 294 590 222 554 C 188 538 180 506 216 486 Z" transform="translate(0 8)" fill="#000" opacity=".16"/>
+       <path d="M 216 486 C 292 522 508 522 584 486 C 620 506 612 538 578 554 C 506 590 294 590 222 554 C 188 538 180 506 216 486 Z" fill="url(#fabricDeep)"/>
+       <path d="M 216 486 C 292 522 508 522 584 486 C 620 506 612 538 578 554 C 506 590 294 590 222 554 C 188 538 180 506 216 486 Z" fill="none" stroke="#7a6b54" stroke-opacity=".55" stroke-width="2.4"/>
+       <path d="M 236 546 C 306 572 494 572 564 546" fill="none" stroke="#f0e7d8" stroke-opacity=".26" stroke-width="1.6" stroke-dasharray="6 4"/>
+    <path d="M 218 486 C 222 400 280 330 400 316 C 520 330 578 400 582 486 C 510 508 290 508 218 486 Z" fill="url(#fabric)"/>
+    <g clip-path="url(#crownClip)">
+      <!-- directional studio light and side-panel shading -->
+      <path d="M 190 530 C 214 362 312 286 390 270 C 310 316 248 398 228 520 Z" fill="#fff" opacity="0.27999999999999997"/>
+      <path d="M 612 530 C 592 356 486 286 410 270 C 494 320 552 408 572 520 Z" fill="#000" opacity="0.099"/>
+      <ellipse cx="328" cy="372" rx="72" ry="48" fill="#fff" opacity="0.1575" transform="rotate(-24 328 372)"/>
+      <path d="M 220 474 C 298 500 502 500 580 474 L 588 522 L 212 522 Z" fill="#000" opacity="0.0576"/>
+      <rect x="180" y="250" width="440" height="290" fill="url(#weave)"/>
+    </g>
+    <path d="M 218 486 C 222 400 280 330 400 316 C 520 330 578 400 582 486 C 510 508 290 508 218 486 Z" fill="none" stroke="#7a6b54" stroke-opacity=".4" stroke-width="2.6"/>
+    <path d="M 400 316 C 398 386 399 446 400 506" fill="none" stroke="#7a6b54" stroke-opacity=".48" stroke-width="2.6"/><path d="M 400 316 C 398 386 399 446 400 506" fill="none" stroke="#f0e7d8" stroke-opacity=".2" stroke-width="1.2" transform="translate(2.5 0)"/><path d="M 400 316 C 350 372 302 436 288 498" fill="none" stroke="#7a6b54" stroke-opacity=".48" stroke-width="2.6"/><path d="M 400 316 C 350 372 302 436 288 498" fill="none" stroke="#f0e7d8" stroke-opacity=".2" stroke-width="1.2" transform="translate(2.5 0)"/><path d="M 400 316 C 450 372 498 436 512 498" fill="none" stroke="#7a6b54" stroke-opacity=".48" stroke-width="2.6"/><path d="M 400 316 C 450 372 498 436 512 498" fill="none" stroke="#f0e7d8" stroke-opacity=".2" stroke-width="1.2" transform="translate(2.5 0)"/><path d="M 400 316 C 320 356 250 420 232 490" fill="none" stroke="#7a6b54" stroke-opacity=".48" stroke-width="2.6"/><path d="M 400 316 C 320 356 250 420 232 490" fill="none" stroke="#f0e7d8" stroke-opacity=".2" stroke-width="1.2" transform="translate(2.5 0)"/><path d="M 400 316 C 480 356 550 420 568 490" fill="none" stroke="#7a6b54" stroke-opacity=".48" stroke-width="2.6"/><path d="M 400 316 C 480 356 550 420 568 490" fill="none" stroke="#f0e7d8" stroke-opacity=".2" stroke-width="1.2" transform="translate(2.5 0)"/>
+    <g fill="#6f604b" stroke="#f0e7d8" stroke-opacity=".35" stroke-width="1.4"><circle cx="346" cy="386" r="4.5"/><circle cx="454" cy="386" r="4.5"/><circle cx="298" cy="444" r="3.6"/><circle cx="502" cy="444" r="3.6"/></g>
+    <ellipse cx="400" cy="318" rx="12" ry="9" fill="url(#fabricDeep)" stroke="#7a6b54" stroke-opacity=".5" stroke-width="2"/>
+    <ellipse cx="396" cy="315" rx="5" ry="3.5" fill="#fff" opacity=".16"/>
+    
+    <g>
+      <text x="400" y="418" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="900" letter-spacing="-.6" fill="#191817">velora<tspan font-size="13" dy="-12">®</tspan></text>
+      <path d="M 342 502 C 344 438 456 438 458 502 Z" fill="url(#cutout)" stroke="#7a6b54" stroke-opacity=".55" stroke-width="5"/>
+      <path d="M 350 502 C 352 448 448 448 450 502 Z" fill="none" stroke="#f0e7d8" stroke-opacity=".22" stroke-width="1.4" stroke-dasharray="4 3"/>
+      <rect x="296" y="472" width="208" height="27" rx="3" fill="#1b1a19" stroke="#7a6b54" stroke-opacity=".7" stroke-width="2"/>
+      <line x1="302" y1="478" x2="446" y2="478" stroke="#f0e7d8" stroke-opacity=".32" stroke-width="1.4" stroke-dasharray="4 3"/>
+      <line x1="302" y1="493" x2="446" y2="493" stroke="#f0e7d8" stroke-opacity=".32" stroke-width="1.4" stroke-dasharray="4 3"/>
+      <rect x="402" y="468" width="26" height="35" rx="3" fill="url(#metal)" stroke="#2a2a2a" stroke-width="1.5"/>
+      <rect x="408" y="475" width="14" height="21" rx="2" fill="none" stroke="#4b4b4b" stroke-width="1.4"/>
+      <line x1="415" y1="472" x2="415" y2="491" stroke="#3c3c3c" stroke-width="2.2" stroke-linecap="round"/>
+    </g>
+    <path d="M 220 486 C 292 507 508 507 580 486" fill="none" stroke="#7a6b54" stroke-opacity=".4" stroke-width="2.4"/>
+  </g>
+</svg>

@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" role="img" aria-labelledby="t d">
+  <title id="t">Arch Logo Cap — Washed Black, front</title>
+  <desc id="d">Arch Logo Cap — Washed Black, front — studio product illustration on a light grey backdrop.</desc>
+  
+  <defs>
+    <linearGradient id="studioBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f8f8f7"/>
+      <stop offset=".55" stop-color="#f5f5f5"/>
+      <stop offset="1" stop-color="#eeeeec"/>
+    </linearGradient>
+    <radialGradient id="studioLight" cx="38%" cy="18%" r="75%">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="floorShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#0b0b0b" stop-opacity=".2"/>
+      <stop offset=".55" stop-color="#0b0b0b" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#0b0b0b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fabric" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#333333"/>
+      <stop offset=".42" stop-color="#1c1c1c"/>
+      <stop offset="1" stop-color="#0c0c0c"/>
+    </linearGradient>
+    <linearGradient id="fabricSoft" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#333333"/>
+      <stop offset=".5" stop-color="#1c1c1c"/>
+      <stop offset="1" stop-color="#0c0c0c"/>
+    </linearGradient>
+    <linearGradient id="fabricRib" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0c0c0c"/>
+      <stop offset=".22" stop-color="#333333"/>
+      <stop offset=".55" stop-color="#232323"/>
+      <stop offset=".85" stop-color="#333333"/>
+      <stop offset="1" stop-color="#0c0c0c"/>
+    </linearGradient>
+    <linearGradient id="fabricDeep" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0c0c0c"/>
+      <stop offset="1" stop-color="#1c1c1c"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f3f3f1"/>
+      <stop offset=".35" stop-color="#9c9c99"/>
+      <stop offset=".62" stop-color="#e3e3e0"/>
+      <stop offset="1" stop-color="#6d6d6a"/>
+    </linearGradient>
+    <linearGradient id="metalDark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b9bcc0"/>
+      <stop offset=".5" stop-color="#53565a"/>
+      <stop offset="1" stop-color="#a9adb1"/>
+    </linearGradient>
+    
+  <pattern id="weave" width="5" height="5" patternUnits="userSpaceOnUse">
+    <path d="M 0 5 L 5 0" stroke="#ffffff" stroke-opacity=".05" stroke-width="1"/>
+    <path d="M 0 0 L 5 5" stroke="#000000" stroke-opacity=".055" stroke-width="1"/>
+  </pattern>
+    
+    <clipPath id="crownClip"><path d="M 232 486 C 236 370 304 278 400 270 C 496 278 564 370 568 486 C 502 512 298 512 232 486 Z"/></clipPath>
+    <linearGradient id="cutout" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d9d9d7"/><stop offset=".4" stop-color="#f0f0ee"/><stop offset="1" stop-color="#f6f6f5"/>
+    </linearGradient>
+  </defs>
+  
+  <rect width="800" height="1000" fill="#f5f5f5"/>
+  <rect width="800" height="1000" fill="url(#studioBg)"/>
+  <rect width="800" height="1000" fill="url(#studioLight)"/>
+  <ellipse cx="400" cy="724" rx="232" ry="27" fill="url(#floorShadow)"/>
+  <g transform="translate(400 492) scale(1.2) translate(-400 -450)">
+    <path d="M 230 480 C 298 506 502 506 570 480 C 636 496 674 540 650 578 C 604 616 480 626 400 626 C 320 626 196 616 150 578 C 126 540 164 496 230 480 Z" transform="translate(0 10)" fill="#000" opacity=".16"/>
+       <path d="M 230 480 C 298 506 502 506 570 480 C 636 496 674 540 650 578 C 604 616 480 626 400 626 C 320 626 196 616 150 578 C 126 540 164 496 230 480 Z" fill="url(#fabricDeep)"/>
+       <path d="M 230 480 C 298 506 502 506 570 480 C 636 496 674 540 650 578 C 604 616 480 626 400 626 C 320 626 196 616 150 578 C 126 540 164 496 230 480 Z" fill="none" stroke="#050505" stroke-opacity=".55" stroke-width="2.4"/>
+       <path d="M 170 560 C 230 594 330 610 400 610 C 470 610 570 594 630 560" fill="none" stroke="#555555" stroke-opacity=".3" stroke-width="1.6" stroke-dasharray="6 4"/>
+       <path d="M 232 486 C 300 512 500 512 568 486" fill="none" stroke="#050505" stroke-opacity=".6" stroke-width="7"/>
+    <path d="M 232 486 C 236 370 304 278 400 270 C 496 278 564 370 568 486 C 502 512 298 512 232 486 Z" fill="url(#fabric)"/>
+    <g clip-path="url(#crownClip)">
+      <!-- directional studio light and side-panel shading -->
+      <path d="M 190 530 C 214 362 312 286 390 270 C 310 316 248 398 228 520 Z" fill="#fff" opacity="0.11200000000000002"/>
+      <path d="M 612 530 C 592 356 486 286 410 270 C 494 320 552 408 572 520 Z" fill="#000" opacity="0.231"/>
+      <ellipse cx="328" cy="372" rx="72" ry="48" fill="#fff" opacity="0.06300000000000001" transform="rotate(-24 328 372)"/>
+      <path d="M 220 474 C 298 500 502 500 580 474 L 588 522 L 212 522 Z" fill="#000" opacity="0.1344"/>
+      <rect x="180" y="250" width="440" height="290" fill="url(#weave)"/>
+    </g>
+    <path d="M 232 486 C 236 370 304 278 400 270 C 496 278 564 370 568 486 C 502 512 298 512 232 486 Z" fill="none" stroke="#050505" stroke-opacity=".4" stroke-width="2.6"/>
+    <path d="M 400 270 C 398 350 399 430 400 500" fill="none" stroke="#050505" stroke-opacity=".48" stroke-width="2.6"/><path d="M 400 270 C 398 350 399 430 400 500" fill="none" stroke="#555555" stroke-opacity=".2" stroke-width="1.2" transform="translate(2.5 0)"/><path d="M 400 270 C 344 328 300 412 292 502" fill="none" stroke="#050505" stroke-opacity=".48" stroke-width="2.6"/><path d="M 400 270 C 344 328 300 412 292 502" fill="none" stroke="#555555" stroke-opacity=".2" stroke-width="1.2" transform="translate(2.5 0)"/><path d="M 400 270 C 456 328 500 412 508 502" fill="none" stroke="#050505" stroke-opacity=".48" stroke-width="2.6"/><path d="M 400 270 C 456 328 500 412 508 502" fill="none" stroke="#555555" stroke-opacity=".2" stroke-width="1.2" transform="translate(2.5 0)"/><path d="M 400 270 C 324 314 256 396 242 490" fill="none" stroke="#050505" stroke-opacity=".48" stroke-width="2.6"/><path d="M 400 270 C 324 314 256 396 242 490" fill="none" stroke="#555555" stroke-opacity=".2" stroke-width="1.2" transform="translate(2.5 0)"/><path d="M 400 270 C 476 314 544 396 558 490" fill="none" stroke="#050505" stroke-opacity=".48" stroke-width="2.6"/><path d="M 400 270 C 476 314 544 396 558 490" fill="none" stroke="#555555" stroke-opacity=".2" stroke-width="1.2" transform="translate(2.5 0)"/>
+    <g fill="#050505" stroke="#555555" stroke-opacity=".35" stroke-width="1.4"><circle cx="344" cy="350" r="5"/><circle cx="456" cy="350" r="5"/><circle cx="292" cy="430" r="4.5"/><circle cx="508" cy="430" r="4.5"/><circle cx="318" cy="392" r="3.2"/><circle cx="482" cy="392" r="3.2"/></g>
+    <ellipse cx="400" cy="272" rx="12" ry="9" fill="url(#fabricDeep)" stroke="#050505" stroke-opacity=".5" stroke-width="2"/>
+    <ellipse cx="396" cy="269" rx="5" ry="3.5" fill="#fff" opacity=".16"/>
+    
+      <defs><path id="capArc" d="M 288 434 Q 400 322 512 434"/></defs>
+      <text font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="900" letter-spacing="9" fill="#ece7dc">
+        <textPath href="#capArc" startOffset="50%" text-anchor="middle">VELORA</textPath>
+      </text>
+      <text x="400" y="466" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" letter-spacing="3.4" fill="#ece7dc" opacity=".85">EST. 2025 — MANILA</text>
+    <path d="M 234 486 C 300 511 500 511 566 486" fill="none" stroke="#050505" stroke-opacity=".4" stroke-width="2.4"/>
+  </g>
+</svg>

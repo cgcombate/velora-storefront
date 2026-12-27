@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1250" width="1000" height="1250" preserveAspectRatio="xMidYMid slice" role="img" aria-label="IN">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a2a2a"/><stop offset="1" stop-color="#101010"/></linearGradient>
+    <pattern id="grid" width="96" height="96" patternUnits="userSpaceOnUse"><path d="M 96 0 L 0 0 0 96" fill="none" stroke="#ffffff" stroke-opacity=".07" stroke-width="1"/></pattern>
+  </defs>
+  <rect width="1000" height="1250" fill="url(#g)"/>
+  <rect width="1000" height="1250" fill="url(#grid)"/>
+  <circle cx="780" cy="425.00000000000006" r="450" fill="none" stroke="#ffffff" stroke-opacity=".12" stroke-width="2"/>
+  <circle cx="780" cy="425.00000000000006" r="312.5" fill="#ffffff" fill-opacity=".04"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#ffffff">
+    <text x="75" y="200" font-size="35" font-weight="700" letter-spacing="10">VELORA® / LOOKBOOK 2026</text>
+    <text x="72" y="700.0000000000001" font-size="194" font-weight="900" letter-spacing="-10">IN</text>
+    <text x="75" y="850.0000000000001" font-size="96" font-weight="900" letter-spacing="-5">MOTION</text>
+    <text x="75" y="1125" font-size="28" font-weight="700" letter-spacing="9">VELORA® — METRO MANILA, PH</text>
+  </g>
+</svg>

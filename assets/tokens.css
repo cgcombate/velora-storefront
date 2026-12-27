@@ -1,0 +1,159 @@
+/* ==========================================================================
+   VELORA — Design Tokens
+   Fonts are self-hosted so the concept storefront renders identically offline.
+   Color + typography names mirror Shopify Dawn's settings schema for an easy
+   1:1 Liquid port.
+   ========================================================================== */
+
+/* ---------- Self-hosted variable + static fonts ---------- */
+@font-face {
+  font-family: "Archivo";
+  src: url("./fonts/archivo-latin-var.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url("./fonts/inter-latin-var.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "IBM Plex Mono";
+  src: url("./fonts/ibm-plex-mono-400-latin.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "IBM Plex Mono";
+  src: url("./fonts/ibm-plex-mono-500-latin.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "IBM Plex Mono";
+  src: url("./fonts/ibm-plex-mono-600-latin.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* ---------- Dawn: Colors ---------- */
+  --color-background: #ffffff;
+  --color-foreground: #111111;
+  --color-surface: #f5f5f5;
+  --color-surface-strong: #ececec;
+  --color-muted: #6b6b6b;
+  --color-muted-light: #9a9a9a;
+  --color-accent: #111111;
+  --color-accent-hover: #2c2c2c;
+  --color-on-accent: #ffffff;
+  --color-border: #eaeaea;
+  --color-border-strong: #d4d4d4;
+  --color-footer: #0e0e0e;
+  --color-footer-muted: #9b9b9b;
+  --color-footer-border: rgba(255, 255, 255, 0.14);
+  --color-danger: #b42318;
+  --color-success: #1c7c4a;
+  --color-overlay: rgba(9, 9, 9, 0.56);
+  --color-overlay-soft: rgba(9, 9, 9, 0.38);
+  --color-scrim: rgba(8, 8, 8, 0.62);
+
+  /* ---------- Dawn: Typography ---------- */
+  --font-heading: "Archivo", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-body: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+
+  --font-size-xs: 0.6875rem;   /* 11px */
+  --font-size-sm: 0.75rem;     /* 12px */
+  --font-size-base: 0.875rem;  /* 14px */
+  --font-size-md: 0.9375rem;   /* 15px */
+  --font-size-lg: 1.125rem;    /* 18px */
+  --font-size-xl: clamp(1.5rem, 1.2rem + 1.1vw, 2.125rem);
+  --font-size-2xl: clamp(2rem, 1.4rem + 2.5vw, 3.5rem);
+  --font-size-hero: clamp(2.9rem, 1.15rem + 7.4vw, 8.75rem);
+
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --font-weight-black: 900;
+
+  --letter-spacing-tight: -0.045em;
+  --letter-spacing-heading: -0.025em;
+  --letter-spacing-label: 0.1em;
+  --letter-spacing-wide: 0.16em;
+  --leading-tight: 0.94;
+  --leading-snug: 1.18;
+  --leading-normal: 1.55;
+
+  /* ---------- Layout ---------- */
+  --page-width: 1440px;
+  --page-gutter: 20px;
+  --header-height: 64px;
+  --section-space: clamp(64px, 8vw, 120px);
+  --catalog-gap: 16px;
+
+  /* ---------- Shape + elevation ---------- */
+  --radius-none: 0;
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-pill: 999px;
+  --shadow-none: none;
+  --shadow-pop: 0 18px 50px rgba(10, 10, 10, 0.16), 0 2px 8px rgba(10, 10, 10, 0.08);
+  --shadow-drawer: -20px 0 60px rgba(10, 10, 10, 0.18);
+
+  /* ---------- Motion ---------- */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --duration-fast: 160ms;
+  --duration-base: 260ms;
+  --duration-slow: 640ms;
+  --duration-hero: 6800ms;
+
+  /* ---------- Layers ---------- */
+  --z-header: 50;
+  --z-utility: 60;
+  --z-overlay: 80;
+  --z-drawer: 90;
+  --z-modal: 100;
+  --z-search: 110;
+  --z-toast: 120;
+
+  /* ---------- Focus ---------- */
+  --focus-ring: 2px solid #111111;
+  --focus-ring-offset: 3px;
+  --focus-ring-inverse: 2px solid #ffffff;
+}
+
+@media (min-width: 768px) {
+  :root {
+    --page-gutter: 32px;
+    --catalog-gap: 24px;
+    --header-height: 72px;
+  }
+}
+
+@media (min-width: 1024px) {
+  :root {
+    --page-gutter: 44px;
+    --header-height: 78px;
+  }
+}
+
+@media (min-width: 1440px) {
+  :root {
+    --page-gutter: 56px;
+  }
+}

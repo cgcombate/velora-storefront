@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" role="img" aria-labelledby="t d">
+  <title id="t">Grid Tee — Studio Bone, front</title>
+  <desc id="d">Grid Tee — Studio Bone, front — front/back studio garment illustration on a light grey backdrop.</desc>
+  
+  <defs>
+    <linearGradient id="studioBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f8f8f7"/>
+      <stop offset=".55" stop-color="#f5f5f5"/>
+      <stop offset="1" stop-color="#eeeeec"/>
+    </linearGradient>
+    <radialGradient id="studioLight" cx="38%" cy="18%" r="75%">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="floorShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#0b0b0b" stop-opacity=".2"/>
+      <stop offset=".55" stop-color="#0b0b0b" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#0b0b0b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fabric" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f3efe6"/>
+      <stop offset=".42" stop-color="#e5dfd3"/>
+      <stop offset="1" stop-color="#c9c0b0"/>
+    </linearGradient>
+    <linearGradient id="fabricSoft" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3efe6"/>
+      <stop offset=".5" stop-color="#e5dfd3"/>
+      <stop offset="1" stop-color="#c9c0b0"/>
+    </linearGradient>
+    <linearGradient id="fabricRib" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c9c0b0"/>
+      <stop offset=".22" stop-color="#f3efe6"/>
+      <stop offset=".55" stop-color="#ddd6c8"/>
+      <stop offset=".85" stop-color="#f3efe6"/>
+      <stop offset="1" stop-color="#c9c0b0"/>
+    </linearGradient>
+    <linearGradient id="fabricDeep" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c9c0b0"/>
+      <stop offset="1" stop-color="#e5dfd3"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f3f3f1"/>
+      <stop offset=".35" stop-color="#9c9c99"/>
+      <stop offset=".62" stop-color="#e3e3e0"/>
+      <stop offset="1" stop-color="#6d6d6a"/>
+    </linearGradient>
+    <linearGradient id="metalDark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b9bcc0"/>
+      <stop offset=".5" stop-color="#53565a"/>
+      <stop offset="1" stop-color="#a9adb1"/>
+    </linearGradient>
+    
+  <pattern id="weave" width="5" height="5" patternUnits="userSpaceOnUse">
+    <path d="M 0 5 L 5 0" stroke="#ffffff" stroke-opacity=".05" stroke-width="1"/>
+    <path d="M 0 0 L 5 5" stroke="#000000" stroke-opacity=".055" stroke-width="1"/>
+  </pattern>
+    <clipPath id="bodyClip"><path d="M 306 178 C 338 248 462 248 494 178 L 600 202 C 628 210 652 230 672 258 L 724 344 C 731 356 726 368 714 378 L 638 428 C 626 436 612 432 605 420 L 578 360 L 568 742 C 568 750 562 755 554 756 C 472 768 328 768 246 756 C 238 755 232 750 232 742 L 222 360 L 195 420 C 188 432 174 436 162 428 L 86 378 C 74 368 69 356 76 344 L 128 258 C 148 230 172 210 200 202 Z"/></clipPath>
+  </defs>
+  
+  <rect width="800" height="1000" fill="#f5f5f5"/>
+  <rect width="800" height="1000" fill="url(#studioBg)"/>
+  <rect width="800" height="1000" fill="url(#studioLight)"/>
+  <ellipse cx="402" cy="790" rx="252" ry="34" fill="url(#floorShadow)"/>
+  <g>
+    <path d="M 306 178 C 338 248 462 248 494 178 L 600 202 C 628 210 652 230 672 258 L 724 344 C 731 356 726 368 714 378 L 638 428 C 626 436 612 432 605 420 L 578 360 L 568 742 C 568 750 562 755 554 756 C 472 768 328 768 246 756 C 238 755 232 750 232 742 L 222 360 L 195 420 C 188 432 174 436 162 428 L 86 378 C 74 368 69 356 76 344 L 128 258 C 148 230 172 210 200 202 Z" fill="url(#fabric)"/>
+    <g clip-path="url(#bodyClip)">
+      
+    <g clip-path="url(#bodyClip)" fill="#151515">
+      <text x="498" y="352" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="900" letter-spacing="-.6">VELORA<tspan font-size="10" dy="-9">®</tspan></text>
+      <text x="498" y="367" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7" font-weight="700" letter-spacing="2.8">HEAVYWEIGHT GOODS</text>
+      <rect x="461" y="376" width="74" height="2" fill="#151515"/>
+    </g>
+      
+    <path d="M 232 590 C 296 642 326 700 338 768 L 232 768 Z" fill="#000" opacity="0.08800000000000001"/>
+    <path d="M 568 430 C 530 530 528 640 560 748 L 568 748 Z" fill="#fff" opacity="0.315"/>
+    <path d="M 276 408 C 306 506 286 612 266 706" fill="none" stroke="#000" stroke-opacity="0.08800000000000001" stroke-width="12" stroke-linecap="round"/>
+    <path d="M 524 412 C 498 520 516 606 500 712" fill="none" stroke="#fff" stroke-opacity="0.405" stroke-width="14" stroke-linecap="round"/>
+    <path d="M 426 500 C 402 580 422 654 404 740" fill="none" stroke="#000" stroke-opacity="0.0512" stroke-width="16" stroke-linecap="round"/>
+    <path d="M 300 300 C 330 350 352 396 358 470" fill="none" stroke="#fff" stroke-opacity="0.3375" stroke-width="12" stroke-linecap="round"/>
+    <path d="M 512 300 C 486 352 464 396 458 452" fill="none" stroke="#000" stroke-opacity="0.044800000000000006" stroke-width="10" stroke-linecap="round"/>
+    <path d="M 320 660 C 356 694 392 712 420 752" fill="none" stroke="#fff" stroke-opacity="0.24750000000000003" stroke-width="9" stroke-linecap="round"/>
+      <rect x="60" y="140" width="680" height="650" fill="url(#weave)"/>
+      
+    </g>
+    <path d="M 306 178 C 338 248 462 248 494 178 L 600 202 C 628 210 652 230 672 258 L 724 344 C 731 356 726 368 714 378 L 638 428 C 626 436 612 432 605 420 L 578 360 L 568 742 C 568 750 562 755 554 756 C 472 768 328 768 246 756 C 238 755 232 750 232 742 L 222 360 L 195 420 C 188 432 174 436 162 428 L 86 378 C 74 368 69 356 76 344 L 128 258 C 148 230 172 210 200 202 Z" fill="none" stroke="#a39988" stroke-opacity=".28" stroke-width="2"/>
+    <!-- sleeve seams + cuffs -->
+    <path d="M 212 348 C 208 294 202 248 200 208" fill="none" stroke="#a39988" stroke-opacity=".32" stroke-width="2.2"/>
+    <path d="M 588 348 C 592 294 598 248 600 208" fill="none" stroke="#a39988" stroke-opacity=".32" stroke-width="2.2"/>
+    <path d="M 93 364 L 169 414" stroke="#a39988" stroke-opacity=".42" stroke-width="2.4" fill="none"/><line x1="103.85714285714286" y1="371.14285714285717" x2="96.85714285714286" y2="385.14285714285717" stroke="#a39988" stroke-opacity=".3" stroke-width="1.6"/><line x1="114.71428571428571" y1="378.2857142857143" x2="107.71428571428571" y2="392.2857142857143" stroke="#a39988" stroke-opacity=".3" stroke-width="1.6"/><line x1="125.57142857142857" y1="385.42857142857144" x2="118.57142857142857" y2="399.42857142857144" stroke="#a39988" stroke-opacity=".3" stroke-width="1.6"/><line x1="136.42857142857142" y1="392.57142857142856" x2="129.42857142857142" y2="406.57142857142856" stroke="#a39988" stroke-opacity=".3" stroke-width="1.6"/><line x1="147.28571428571428" y1="399.7142857142857" x2="140.28571428571428" y2="413.7142857142857" stroke="#a39988" stroke-opacity=".3" stroke-width="1.6"/><line x1="158.14285714285714" y1="406.85714285714283" x2="151.14285714285714" y2="420.85714285714283" stroke="#a39988" stroke-opacity=".3" stroke-width="1.6"/>
+    <path d="M 707 364 L 631 414" stroke="#a39988" stroke-opacity=".42" stroke-width="2.4" fill="none"/><line x1="696.1428571428571" y1="371.14285714285717" x2="703.1428571428571" y2="385.14285714285717" stroke="#a39988" stroke-opacity=".3" stroke-width="1.6"/><line x1="685.2857142857143" y1="378.2857142857143" x2="692.2857142857143" y2="392.2857142857143" stroke="#a39988" stroke-opacity=".3" stroke-width="1.6"/><line x1="674.4285714285714" y1="385.42857142857144" x2="681.4285714285714" y2="399.42857142857144" stroke="#a39988" stroke-opacity=".3" stroke-width="1.6"/><line x1="663.5714285714286" y1="392.57142857142856" x2="670.5714285714286" y2="406.57142857142856" stroke="#a39988" stroke-opacity=".3" stroke-width="1.6"/><line x1="652.7142857142857" y1="399.7142857142857" x2="659.7142857142857" y2="413.7142857142857" stroke="#a39988" stroke-opacity=".3" stroke-width="1.6"/><line x1="641.8571428571429" y1="406.85714285714283" x2="648.8571428571429" y2="420.85714285714283" stroke="#a39988" stroke-opacity=".3" stroke-width="1.6"/>
+    <path d="M 232 360 C 248 352 258 342 266 326" fill="none" stroke="#a39988" stroke-opacity=".34" stroke-width="2.4"/>
+    <path d="M 568 360 C 552 352 542 342 534 326" fill="none" stroke="#a39988" stroke-opacity=".34" stroke-width="2.4"/>
+    <!-- side seams + hem -->
+    <path d="M 240 370 L 246 728" fill="none" stroke="#a39988" stroke-opacity=".22" stroke-width="1.8"/>
+    <path d="M 560 370 L 554 728" fill="none" stroke="#a39988" stroke-opacity=".22" stroke-width="1.8"/>
+    <path d="M 246 734 C 330 746 470 746 554 734" fill="none" stroke="#a39988" stroke-opacity=".4" stroke-width="2.4"/>
+    <path d="M 246 741 C 330 753 470 753 554 741" fill="none" stroke="#a39988" stroke-opacity=".22" stroke-width="1.3" stroke-dasharray="5 4"/>
+    
+    <path d="M 304 176 C 342 254 458 254 496 176" transform="translate(0 8)" fill="none" stroke="#000" stroke-opacity=".22" stroke-width="9" stroke-linecap="round"/>
+    <path d="M 322 170 C 352 228 448 228 478 170 C 440 150 360 150 322 170 Z" fill="#111111"/>
+    <path d="M 322 170 C 352 228 448 228 478 170 C 440 150 360 150 322 170 Z" fill="none" stroke="#000" stroke-opacity=".5" stroke-width="4"/>
+    <path d="M 304 176 C 342 254 458 254 496 176 L 478 170 C 448 228 352 228 322 170 Z" fill="url(#fabricRib)"/>
+    <path d="M 304 176 C 342 254 458 254 496 176 L 478 170 C 448 228 352 228 322 170 Z" fill="none" stroke="#a39988" stroke-opacity=".38" stroke-width="2"/>
+    <path d="M 322 170 C 352 228 448 228 478 170" fill="none" stroke="#fbf8f1" stroke-opacity=".25" stroke-width="1.2" transform="translate(0 3)"/>
+  </g>
+</svg>

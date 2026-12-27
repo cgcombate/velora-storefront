@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1200" width="1920" height="1200" preserveAspectRatio="xMidYMid slice" role="img" aria-label="ARCHIVE">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b1b1b"/><stop offset="1" stop-color="#070707"/></linearGradient>
+    <pattern id="grid" width="96" height="96" patternUnits="userSpaceOnUse"><path d="M 96 0 L 0 0 0 96" fill="none" stroke="#ffffff" stroke-opacity=".07" stroke-width="1"/></pattern>
+  </defs>
+  <rect width="1920" height="1200" fill="url(#g)"/>
+  <rect width="1920" height="1200" fill="url(#grid)"/>
+  <circle cx="1497.6000000000001" cy="408.00000000000006" r="432" fill="none" stroke="#ffffff" stroke-opacity=".12" stroke-width="2"/>
+  <circle cx="1497.6000000000001" cy="408.00000000000006" r="300" fill="#ffffff" fill-opacity=".04"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#ffffff">
+    <text x="144" y="192" font-size="34" font-weight="700" letter-spacing="10">VELORA® / DROP 04</text>
+    <text x="138.23999999999998" y="672.0000000000001" font-size="186" font-weight="900" letter-spacing="-10">ARCHIVE</text>
+    <text x="144" y="816.0000000000001" font-size="92" font-weight="900" letter-spacing="-5">ESSENTIALS</text>
+    <text x="144" y="1080" font-size="26" font-weight="700" letter-spacing="8">VELORA® — METRO MANILA, PH</text>
+  </g>
+</svg>
